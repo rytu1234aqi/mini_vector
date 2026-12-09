@@ -39,3 +39,25 @@ void mini_vector::push_back(int value) {
     }
     _data[_size++] = value;
 }
+
+int& mini_vector::operator[](std::size_t index) {
+    return _data[index];
+}
+
+const int& mini_vector::operator[](std::size_t index) const {
+    return _data[index];
+}
+
+int& mini_vector::at(std::size_t index) {
+    if (index >= _size) {
+        throw std::out_of_range("pop_back() called on an empty vector");
+    }
+    return _data[index];
+}
+
+const int& mini_vector::at(std::size_t index) const {
+    if (index >= _size) {
+        throw std::out_of_range("at() index out of range");
+    }
+    return _data[index];
+}

@@ -16,4 +16,10 @@ public:
 
     void pop_back();
     void push_back(int value);
+
+    int& operator[](std::size_t index);
+    const int& operator[](std::size_t index) const;
+
+    int& at(std::size_t index);
+    const int& at(std::size_t index) const;
 };
