@@ -14,4 +14,6 @@ public:
     std::size_t get_Capacity() const;
     bool empty() const;
 
+    void pop_back();
+    void push_back(int value);
 };
